@@ -37,7 +37,7 @@ This repository provides a steady-state, one-dimensional coupled thermal-network
 
 * **Verification vs. Mathur et al. (2006) Theoretical Benchmark (27 cases):** MAPE = 6.13%, max relative deviation = 12.59%, MBE = +0.220 ACH, $r^2 = 0.9803$, $R^2_{1:1} = 0.8921$. Restricting the convective correlation to the laminar-only branch (Appendix A of Mathur et al., 2006) reduces MAPE to 3.85% (max 8.41%, MBE = +0.055 ACH, $R^2_{1:1} = 0.9627$).
 * **Comparison vs. Mathur et al. (2006) Experimental Column (27 cases):** MAPE = 17.58% (compared with 16.13% for the original theoretical column of Mathur et al., 2006).
-* **Taguchi L16 Variance Decomposition:** $d = z$ contributes 67.95%, $I$ contributes 16.88%, $L_w$ contributes 14.24%, and the unmodeled residual accounts for 0.93% ($R^2 = 99.07\%$, $R^2_{\text{adj}} = 97.67\%$, $R^2_{\text{pred}} = 93.36\%$).
+* **Taguchi L16 Variance Decomposition:** $d = z$ contributes 67.95%, $I$ contributes 16.88%, $L_w$ contributes 14.24%, and the unmodeled residual accounts for 0.93% (R² = 99.07%, R²_adj = 97.67%, R²_pred = 93.36%).
 * **High-Level Corner Point ($1500\text{ mm}, 150\text{ mm}, 700\text{ W/m}^2$):** $Q = 0.04700\text{ m}^3/\text{s}$, $u_{\text{out}} = 0.3133\text{ m/s}$, $\text{ACH} = 6.27\text{ h}^{-1}$ (for $27\text{ m}^3$).
 * **Full-Factorial 64-Run Decomposition:** Main effects contribute 60.11% ($d = z$), 19.39% ($I$), and 17.57% ($L_w$); total two-way and three-way interactions sum to 2.93%. Range-independent log-log elasticity fit yields $Q \propto L_w^{0.653}\,d^{0.713}\,I^{0.426}$ ($R^2_{\log} = 0.99805$).
 
@@ -48,8 +48,8 @@ This repository provides a steady-state, one-dimensional coupled thermal-network
 * `data/validation_27_cases.csv`: Full 27-case benchmark verification and experimental comparison dataset.
 * `data/taguchi_L16_results.csv`: 16-run Taguchi L16 inputs, airflow outputs, S/N ratios, temperatures, and Rayleigh numbers.
 * `data/full_factorial_64_runs.csv`: Complete 64-run factorial dataset and L16 additive out-of-sample predictions.
-* `figures/Fig2_Validation_Updated.png` and `figures/Fig3_Main_Effects_SN.png`: Archival 300 DPI figures.
-* `requirements.txt`, `CITATION.cff`, `LICENSE`, `.gitignore`: Reproducibility, citation, and licensing metadata.
+* `figures/ (generated upon execution): Creates Fig2_Validation_Updated.png and Fig3_Main_Effects_SN.png (300 DPI).
+* `requirements.txt, CITATION.cff, LICENSE: Reproducibility, citation, and licensing metadata.
 
 ## Computational Environment and Usage
 
